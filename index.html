@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vanilla JS модули</title>
+    <style>
+      body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+      main { max-width: 900px; margin: 0 auto; padding: 20px; }
+      h1 { font-size: 20px; margin: 0 0 12px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+      .card { border: 1px solid #ddd; border-radius: 8px; padding: 12px; }
+      .row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+      .spacer { flex: 1; }
+      input { padding: 6px 8px; border: 1px solid #ccc; border-radius: 6px; }
+      button { padding: 6px 10px; border: 1px solid #ccc; background: #f7f7f7; border-radius: 6px; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Простой проект на чистом JS: два модуля</h1>
+      <div class="grid">
+        <div id="greeting" class="card"></div>
+        <div id="counter" class="card"></div>
+      </div>
+    </main>
+    <script type="module" src="./index.js"></script>
+  </body>
+  </html>
+
